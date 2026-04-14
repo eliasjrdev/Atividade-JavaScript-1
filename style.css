@@ -1,0 +1,86 @@
+*{
+    padding: 0;
+    box-sizing: border-box;
+    margin: 0;
+}
+
+body{
+    background-color: #141B23;
+    color: white;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+h1,h2,h3{
+   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+h1{
+    margin-bottom: 20px;
+}
+
+ul{
+    margin-left: 30px;
+}
+
+strong{
+    font-size: 20px;
+}
+
+.container-artigo{
+    width: 70%;
+    background-color: #172232;
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 40px;
+}
+
+.lista-saidas{
+    background-color: #FFBD00;
+    margin-bottom: 20px;
+    padding: 10px;
+    font-size: 18px;
+    color: black;
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.btn-teste{
+    padding: 10px;
+    width: 210px;
+    background-color:#172232;
+    color: white;
+    border: none;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.btn-teste:hover{
+   
+    background-color:#101824;
+    
+}
+
+.code{
+    background-color:#161b2262 ;
+    color: white;
+    padding: 5px;
+    width: fit-content;
+}
+
+.btn-teste-sintaxe{
+    width: 300px;
+}
+
+.btn-var{
+    background-color: #FFBD00;
+    padding: 5px;
+    cursor: pointer;
+}

@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atividade JavaScript 1</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <h1 class="Titulo">
+        Atividade JavaScript-1
+    </h1>
+
+    <article class="container-artigo">
+        <h2>O que é um tipo de saída em JavaScript?</h2>
+        <p>
+            Um tipo de saída em JS é uma forma de exibir uma informação, seja para o usuário, mostrando algo diretamente
+            na tela
+            ou para o desenvolvedor, através de um "Console.log" por exemplo.
+        </p>
+        <h3>3 Tipos de Saída em Js.</h3>
+        <ol class="lista-ordenada">
+
+            <li class="lista-saidas">
+                <p><strong>alert()</strong></p>
+                <p>Mostra um pop-up na tela</p>
+                <p>A sintaxe utilizada é: <br></p>
+                <p class="code"><code>
+                        alert("Olá, eu sou um tipo de saída alert em Js.")
+                    </code></p>
+                <button class="btn-teste btn-alert">Teste clicando aqui</button>
+
+            </li>
+
+            <li class="lista-saidas">
+                <p><strong>console.log()</strong></p>
+                <p>Mostra a mensagem definida, no console do navegador.</p>
+                <p>A sintaxe utilizada é: <br></p>
+                <p class="code"><code>
+                        console.log("Olá, eu sou um tipo de console.log em Js.")
+                    </code></p>
+                <button class="btn-teste btn-console">Teste clicando aqui</button>
+                <p style="color:red">É necessário abrir o dev-tools para ver o resultado.</p>
+            </li>
+
+            <li class="lista-saidas">
+                <p><strong>document.write()</strong></p>
+                <p>Escreve conteúdo direto no HTML. Deve ser escrito sempre dentro de uma tag script</p>
+                <p>A sintaxe utilizada é: <br></p>
+                <p class="code"><code>
+                        document.write("Olá, eu sou um tipo de saída Write em Js.")
+                    </code></p>
+
+                <button class="btn-teste btn-write">Teste clicando aqui</button>
+            </li>
+
+        </ol>
+    </article>
+
+    <article class="container-artigo">
+        <h2>Declarações, Sintaxe e Comentários</h2>
+
+        <ol class="lista-ordenada">
+
+            <li class="lista-saidas">
+                <h3>Declaração</h3>
+                <p>
+                    Uma declaração em JS é qualquer linha (ou bloco) de código que faz algo acontecer.
+                </p>
+                <h4>Ex: Declaração de variável</h4>
+                <p class="code"><code>
+                        let nome = "Ricardo";
+                    </code></p>
+                <p>Aqui está sendo declarada uma variável</p>
+            </li>
+
+            <li class="lista-saidas">
+                <h3>Comentários</strong></h3>
+                <p>Comentários são uma ferramenta de comunicação dentro do código, servindo para:</p>
+                <ul>
+                    <li>Ajudar na manutenção</li>
+                    <li>Facilitar o entendimento de um trecho de código mais complexo.</li>
+                    <li>Ajudar na manutenção do código</li>
+                </ul>
+                <p>Exemplo do uso de comentários: <br></p>
+                <p class="code">
+                    <code>
+                        // Declara uma variável chamada "idade" e atribui o valor numérico 25 a ela <br>
+                        let idade = 25; <br>
+                        <br>
+                        // Exibe o valor da variável "idade" no console do navegador<br>
+                        console.log(idade);
+                    </code>
+                </p>
+
+            </li>
+
+            <li class="lista-saidas">
+                <h3>Sintaxe</strong></h3>
+                <p>Sintaxe é como a gramática de uma línguagem de programação.</p>
+                <ul>
+                    <li>Se você escreve uma frase com a gramática errada, ela pode não fazer sentido.</li>
+                    <li>Se você escreve código com sintaxe errada, ele não executa (ou dá erro).</li>
+                </ul>
+                <p>Exemplo: <br></p>
+                <p class="code">
+                    <code>
+                        let nome = "Ana <br>
+                        console.log(nome<br>
+                        <br>
+                    </code>
+
+                </p>
+
+                <p>O código acima geraria o seguinte erro:</p>
+                <p class="code">
+                    <code>
+                        Uncaught SyntaxError: Invalid or unexpected token
+                    </code>
+                </p>
+                <p>Isso porque na declaração da variável "nome" ficou faltando a aspa de fechamento na hora da
+                    declaração do valor.</p>
+                <p>E no "console.log" ficou faltando o fechamento do parentese.</p>
+                <p><strong>A versão correta desse código ficaria assim:</strong></p>
+                <p class="code">
+                    <code>
+                    let nome = "Ana" <br>
+                    console.log(nome)<br>
+                <br>
+                </code>
+                </p>
+                <button onclick="testarSintaxe()" class="btn-teste btn-teste-sintaxe">Agora sim funciona. Teste clicando
+                    aqui</button>
+                <p style="color:red">É necessário abrir o dev-tools para ver o resultado.</p>
+            </li>
+
+            <li class="lista-saidas">
+                <h3>Variáveis</strong></h3>
+                <p>Em JavaScript existem 3 tipos de declarações de variáveis. Sendo elas: var, let e const </p>
+                <p>Sintaxe de Uso:</p>
+                <ul>
+                    <li><strong>var nome = 'jose'</strong></li>
+                    <li><strong>let nome = 'jose'</strong></li>
+                    <li><strong>const nome = 'jose'</strong></li>
+                </ul>
+                <p>Diferenças de uso entre cada uma:<br></p>
+
+                <p class="code">
+                    <code>
+                        // var possui escopo global, isso significa que ela funciona em qualquer parte do código onde for chamada.<br>
+                        // Exemplo: <br>
+                        <br>
+                   
+                        function testarVar(){<br>
+
+                            if (true) {<br>
+                            var x = 10;<br>
+                        }<br>
+                            console.log('Valor de x é: ' + x);<br>
+                        }<br>
+                        <br>
+
+                        // Esse código funcina apesar de estarmos buscando o valor da variável,<br> fora do bloco onde ela foi declarada, porque "var" possui escopo global <br>
+                    </code>
+                </p>
+                <button onclick="testarVar()" class="btn-teste">Teste o funcionamento (var)</button>
+
+                <p class="code" style="margin-top: 20px;">
+                    <code>
+                        // *let possui escopo local, isso significa que diferente de "var" ela funciona apenas dentro do escopo onde foi declarada.<br>
+                        // Exemplo: <br>
+                         <br>
+                        function testarLet(){<br>
+
+                            if (true) {<br>
+                            let x = 10;<br>
+                        }<br>
+                            alert('Valor de x é: ' + x);<br>
+                        }<br>
+                        <br>
+                       
+                        <button onclick="testarLet()" class="btn-teste">Teste o funcionamento com erro (let)</button><br>
+                        <br>
+                        <span style="color:red">Verifique no console do dev tools que existe um erro sendo exibido</span><br>
+                        <br>
+                         // Esse código não funciona porque estamos tentando acessar o valor da variável "x" <br> fora do bloco onde ela foi declarada e "let" possui escopo local;
+                         <br>
+                        <br>
+
+                        <br>
+                        function testarLet2(){<br>
+
+                            if (true) {<br>
+                            let x = 10;<br>
+                            alert('Valor de x é: ' + x);<br>
+                        }
+                        <br>  
+                        
+                        <br>
+                         // Agora sim estamos tentando acessar a variável "x" no local correto, <br> que é dentro do bloco onde ela foi declarada.
+                         E agora sim, o código funciona.;
+                        <br>
+                        <br>
+                         <button onclick="testarLet2()" class="btn-teste">Teste o funcionamento sem erro (let)</button>
+                        
+                    </code>
+                </p>
+
+                <p class="code" style="margin-top: 20px;">
+                    <code>
+                        // *Const possui a mesma regra de escopo de *let, a diferença é que ao usar const, o seu valor não pode ser alterado.<br>
+                        // Exemplo: <br>
+                        <br>
+                        // Com *let eu poderia fazer isso: <br>
+                        <br>
+                        if(true){<br>
+                            let a = 20;<br>
+
+                            a = 50;<br>
+
+                            console.log(a)<br>
+                            
+                        }
+                        <br>
+                         // O valor 50 seria impresso<br>
+                        <br>
+                        // Mas isso não funciona para const, se por acaso nós fizermos:<br>
+                        if(true){<br>
+                            const a = 20;<br>
+
+                            a = 50;<br>
+
+                            console.log(a)<br>
+                            
+                        }
+                    </code>
+                </p>
+                <button onclick="testarConst()" class="btn-teste">Testar (const)</button>
+                <span style="color: red;">Ao clicar no botão e nada acontecer, abra a aba console do dev tools.<br>
+                    Você verá o erro <strong>(Uncaught TypeError: Assignment to constant variable.)</strong> sendo
+                    exibido.</span>
+
+            </li>
+
+            <li class="lista-saidas">
+                <h3>Quando usar var, let ou const ?</strong></h3>
+                <ul>
+                    <li><Strong>var:</Strong> Quando o valor da variável não deve ser reatribuido (Const é sempre mais
+                        seguro) </li>
+                    <li><Strong>let:</Strong> Quando o valor deverá ser reatibuido </li>
+                    <li><Strong>const:</Strong> Apenas para casos muito específicos em que se deseja que a variável
+                        tenha escopo geral. </li>
+                </ul>
+
+            </li>
+
+            Testes gerais de variáveis:
+            <code>
+                //const nomeCompleto = 'joao da silva' 
+                <button onclick="testarNome()" class="btn-var">Teste aqui (Console)</button>
+            </code>
+
+            <code>
+                //const idade = 25;
+                <button onclick="testarIdade()" class="btn-var">Teste aqui (Console)</button>
+            </code>
+
+            <code>
+                //const cidade = 'São Paulo' 
+                <button onclick="testarCidade()" class="btn-var">Teste aqui (Console)</button>
+            </code>
+
+        </ol>
+    </article>
+
+    <article class="container-artigo">
+        <h2>Operadores</h2>
+
+        <ol class="lista-ordenada">
+            <li class="lista-saidas">
+                <h3>1 - Operadores Aritméticos</h3>
+                <p>São usados para realizar operações matemáticas básicas entre valores numéricos.</p>
+                <ul>
+                    <li><strong>+ (Adição):</strong> Soma valores.</li>
+                    <li><strong>- (Subtração):</strong> Subtrai valores.</li>
+                    <li><strong>* (Multiplicação):</strong> Multiplica valores.</li>
+                </ul>
+            </li>
+
+            <li class="lista-saidas">
+                <h3>2 - Operadores de Comparação</h3>
+                <p>São usados para comparar dois valores e retornam um valor lógico (verdadeiro ou falso).</p>
+                <ul>
+                    <li><strong>== (Igual a):</strong> Verifica se os valores são iguais.</li>
+                    <li><strong>!= (Diferente de):</strong> Verifica se os valores são diferentes.</li>
+                    <li><strong>> (Maior que):</strong> Verifica se o valor da esquerda é maior que o da direita.</li>
+                </ul>
+            </li>
+
+            <li class="lista-saidas">
+                <h3>3 - Cálculos com </h3>
+                <p>Digite dois números abaixo para realizar as operações aritméticas:</p>
+
+                <div class="container-inputs" style="margin: 15px 0;">
+                    <input type="number" id="num1" placeholder="Número 1"
+                        style="padding: 8px; border-radius: 5px;">
+                    <input type="number" id="num2" placeholder="Número 2"
+                        style="padding: 8px; border-radius: 5px; ">
+                </div>
+
+                <button onclick="calcularDinamicamente()" class="btn-teste">Calcular Tudo</button>
+
+                <div id="resultado-operacoes"
+                    style="color:white; margin-top: 20px; padding: 15px; background-color: #A57E0D;  display: none;">
+                </div>
+            </li>
+
+            <li class="lista-saidas">
+                <h3>4 - Comparação de Variáveis</h3>
+                <p>Verifica se duas variáveis são iguais ou diferentes no console.</p>
+                <p class="code">
+                    <code>
+                        let v1 = "10"; <br>
+                        let v2 = 10; <br>
+                    </code>
+                </p>
+                <button onclick="compararVariaveis()" class="btn-teste">Comparar no Console</button>
+                <p style="color:red">Abra o dev-tools para ver o resultado.</p>
+            </li>
+
+            <li class="lista-saidas">
+                <h3>5 - Operadores Lógicos</h3>
+                <p>Usados para combinar múltiplas verificações.</p>
+                <p><strong>&& (E):</strong> Todas as condições devem ser verdadeiras.</p>
+                <p><strong>|| (OU):</strong> Pelo menos uma condição deve ser verdadeira.</p>
+                <button onclick="testarLogica()" class="btn-teste">Testar Condições Lógicas</button>
+            </li>
+        </ol>
+    </article>
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>
